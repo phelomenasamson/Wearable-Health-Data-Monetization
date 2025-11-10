@@ -1,0 +1,11 @@
+[project]
+name = "health-data"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.wearable-health-data]
+path = "contracts/wearable-health-data.clar"
+depends_on = []
